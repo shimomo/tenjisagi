@@ -1,0 +1,71 @@
+{
+    "date": "2026-12-07",
+    "racers": {
+        "3662": {
+            "number": 3662,
+            "name": "大庭 元明",
+            "race_count": 1,
+            "changed_race_count": 0,
+            "changed_race_rate": 0,
+            "outer_race_count": 0,
+            "outer_race_rate": 0,
+            "inner_race_count": 0,
+            "inner_race_rate": 0
+        },
+        "3773": {
+            "number": 3773,
+            "name": "津留 浩一郎",
+            "race_count": 1,
+            "changed_race_count": 0,
+            "changed_race_rate": 0,
+            "outer_race_count": 0,
+            "outer_race_rate": 0,
+            "inner_race_count": 0,
+            "inner_race_rate": 0
+        },
+        "4033": {
+            "number": 4033,
+            "name": "伊藤 将吉",
+            "race_count": 1,
+            "changed_race_count": 0,
+            "changed_race_rate": 0,
+            "outer_race_count": 0,
+            "outer_race_rate": 0,
+            "inner_race_count": 0,
+            "inner_race_rate": 0
+        },
+        "4134": {
+            "number": 4134,
+            "name": "杉山 貴博",
+            "race_count": 1,
+            "changed_race_count": 0,
+            "changed_race_rate": 0,
+            "outer_race_count": 0,
+            "outer_race_rate": 0,
+            "inner_race_count": 0,
+            "inner_race_rate": 0
+        },
+        "5186": {
+            "number": 5186,
+            "name": "遠藤 圭吾",
+            "race_count": 1,
+            "changed_race_count": 0,
+            "changed_race_rate": 0,
+            "outer_race_count": 0,
+            "outer_race_rate": 0,
+            "inner_race_count": 0,
+            "inner_race_rate": 0
+        },
+        "5235": {
+            "number": 5235,
+            "name": "岩田 凌",
+            "race_count": 1,
+            "changed_race_count": 0,
+            "changed_race_rate": 0,
+            "outer_race_count": 0,
+            "outer_race_rate": 0,
+            "inner_race_count": 0,
+            "inner_race_rate": 0
+        }
+    }
+}
