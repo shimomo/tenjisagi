@@ -17,8 +17,6 @@ jobs:
       fail-fast: false
       matrix:
         php-version:
-          - '8.3'
-          - '8.4'
           - '8.5'
         phpunit-version:
           - '12.5.8'
@@ -26,9 +24,6 @@ jobs:
         dependency-version:
           - prefer-lowest
           - prefer-stable
-        exclude:
-          - php-version: '8.3'
-            phpunit-version: '13.0'
     steps:
       - name: Setup PHP ${{ matrix.php-version }}
         uses: shivammathur/setup-php@v2
