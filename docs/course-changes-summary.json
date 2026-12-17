@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-16T23:53:39+00:00",
+    "generated_at": "2026-12-17T05:22:05+00:00",
     "racers": {
         "5387": {
             "number": 5387,
@@ -37,13 +37,13 @@
         "3981": {
             "number": 3981,
             "name": "今坂 晃広",
-            "race_count": 222,
+            "race_count": 223,
             "changed_race_count": 33,
-            "changed_race_rate": 0.1486,
+            "changed_race_rate": 0.148,
             "outer_race_count": 24,
-            "outer_race_rate": 0.1081,
+            "outer_race_rate": 0.1076,
             "inner_race_count": 9,
-            "inner_race_rate": 0.0405
+            "inner_race_rate": 0.0404
         },
         "3857": {
             "number": 3857,
@@ -136,13 +136,13 @@
         "4020": {
             "number": 4020,
             "name": "川上 清人",
-            "race_count": 198,
+            "race_count": 199,
             "changed_race_count": 20,
-            "changed_race_rate": 0.101,
+            "changed_race_rate": 0.1005,
             "outer_race_count": 16,
-            "outer_race_rate": 0.0808,
+            "outer_race_rate": 0.0804,
             "inner_race_count": 4,
-            "inner_race_rate": 0.0202
+            "inner_race_rate": 0.0201
         },
         "5393": {
             "number": 5393,
@@ -334,13 +334,13 @@
         "5366": {
             "number": 5366,
             "name": "塩嶋 泰空",
-            "race_count": 136,
+            "race_count": 137,
             "changed_race_count": 13,
-            "changed_race_rate": 0.0956,
+            "changed_race_rate": 0.0949,
             "outer_race_count": 10,
-            "outer_race_rate": 0.0735,
+            "outer_race_rate": 0.073,
             "inner_race_count": 3,
-            "inner_race_rate": 0.0221
+            "inner_race_rate": 0.0219
         },
         "5384": {
             "number": 5384,
@@ -859,17 +859,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0199
         },
-        "3415": {
-            "number": 3415,
-            "name": "松井 繁",
-            "race_count": 235,
-            "changed_race_count": 28,
-            "changed_race_rate": 0.1191,
-            "outer_race_count": 14,
-            "outer_race_rate": 0.0596,
-            "inner_race_count": 14,
-            "inner_race_rate": 0.0596
-        },
         "5279": {
             "number": 5279,
             "name": "石渡 翔一郎",
@@ -892,6 +881,17 @@
             "inner_race_count": 1,
             "inner_race_rate": 0.0054
         },
+        "3415": {
+            "number": 3415,
+            "name": "松井 繁",
+            "race_count": 236,
+            "changed_race_count": 28,
+            "changed_race_rate": 0.1186,
+            "outer_race_count": 14,
+            "outer_race_rate": 0.0593,
+            "inner_race_count": 14,
+            "inner_race_rate": 0.0593
+        },
         "4332": {
             "number": 4332,
             "name": "村上 彰一",
@@ -913,17 +913,6 @@
             "outer_race_rate": 0.0591,
             "inner_race_count": 7,
             "inner_race_rate": 0.0376
-        },
-        "5403": {
-            "number": 5403,
-            "name": "藤山 湧太",
-            "race_count": 153,
-            "changed_race_count": 12,
-            "changed_race_rate": 0.0784,
-            "outer_race_count": 9,
-            "outer_race_rate": 0.0588,
-            "inner_race_count": 3,
-            "inner_race_rate": 0.0196
         },
         "4268": {
             "number": 4268,
@@ -969,6 +958,17 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.0106
         },
+        "5403": {
+            "number": 5403,
+            "name": "藤山 湧太",
+            "race_count": 154,
+            "changed_race_count": 12,
+            "changed_race_rate": 0.0779,
+            "outer_race_count": 9,
+            "outer_race_rate": 0.0584,
+            "inner_race_count": 3,
+            "inner_race_rate": 0.0195
+        },
         "3554": {
             "number": 3554,
             "name": "仲口 博崇",
@@ -1005,13 +1005,13 @@
         "4238": {
             "number": 4238,
             "name": "毒島 誠",
-            "race_count": 207,
+            "race_count": 208,
             "changed_race_count": 28,
-            "changed_race_rate": 0.1353,
+            "changed_race_rate": 0.1346,
             "outer_race_count": 12,
-            "outer_race_rate": 0.058,
+            "outer_race_rate": 0.0577,
             "inner_race_count": 16,
-            "inner_race_rate": 0.0773
+            "inner_race_rate": 0.0769
         },
         "4340": {
             "number": 4340,
@@ -1181,13 +1181,13 @@
         "3303": {
             "number": 3303,
             "name": "渡辺 豊",
-            "race_count": 234,
+            "race_count": 235,
             "changed_race_count": 21,
-            "changed_race_rate": 0.0897,
+            "changed_race_rate": 0.0894,
             "outer_race_count": 13,
-            "outer_race_rate": 0.0556,
+            "outer_race_rate": 0.0553,
             "inner_race_count": 8,
-            "inner_race_rate": 0.0342
+            "inner_race_rate": 0.034
         },
         "4898": {
             "number": 4898,
@@ -1431,17 +1431,6 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.0116
         },
-        "5100": {
-            "number": 5100,
-            "name": "栗原 一馬",
-            "race_count": 153,
-            "changed_race_count": 9,
-            "changed_race_rate": 0.0588,
-            "outer_race_count": 8,
-            "outer_race_rate": 0.0523,
-            "inner_race_count": 1,
-            "inner_race_rate": 0.0065
-        },
         "5367": {
             "number": 5367,
             "name": "赤松 咲香",
@@ -1474,6 +1463,17 @@
             "outer_race_rate": 0.0519,
             "inner_race_count": 0,
             "inner_race_rate": 0
+        },
+        "5100": {
+            "number": 5100,
+            "name": "栗原 一馬",
+            "race_count": 154,
+            "changed_race_count": 9,
+            "changed_race_rate": 0.0584,
+            "outer_race_count": 8,
+            "outer_race_rate": 0.0519,
+            "inner_race_count": 1,
+            "inner_race_rate": 0.0065
         },
         "4177": {
             "number": 4177,
@@ -1552,17 +1552,6 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.011
         },
-        "3834": {
-            "number": 3834,
-            "name": "細川 明人",
-            "race_count": 181,
-            "changed_race_count": 18,
-            "changed_race_rate": 0.0994,
-            "outer_race_count": 9,
-            "outer_race_rate": 0.0497,
-            "inner_race_count": 9,
-            "inner_race_rate": 0.0497
-        },
         "4015": {
             "number": 4015,
             "name": "前野 竜一",
@@ -1584,6 +1573,17 @@
             "outer_race_rate": 0.0495,
             "inner_race_count": 3,
             "inner_race_rate": 0.0149
+        },
+        "3834": {
+            "number": 3834,
+            "name": "細川 明人",
+            "race_count": 182,
+            "changed_race_count": 18,
+            "changed_race_rate": 0.0989,
+            "outer_race_count": 9,
+            "outer_race_rate": 0.0495,
+            "inner_race_count": 9,
+            "inner_race_rate": 0.0495
         },
         "3419": {
             "number": 3419,
@@ -1728,17 +1728,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0132
         },
-        "4626": {
-            "number": 4626,
-            "name": "伊藤 紘章",
-            "race_count": 165,
-            "changed_race_count": 10,
-            "changed_race_rate": 0.0606,
-            "outer_race_count": 8,
-            "outer_race_rate": 0.0485,
-            "inner_race_count": 2,
-            "inner_race_rate": 0.0121
-        },
         "5360": {
             "number": 5360,
             "name": "高木 茉白",
@@ -1760,6 +1749,17 @@
             "outer_race_rate": 0.0482,
             "inner_race_count": 6,
             "inner_race_rate": 0.0361
+        },
+        "4626": {
+            "number": 4626,
+            "name": "伊藤 紘章",
+            "race_count": 166,
+            "changed_race_count": 10,
+            "changed_race_rate": 0.0602,
+            "outer_race_count": 8,
+            "outer_race_rate": 0.0482,
+            "inner_race_count": 2,
+            "inner_race_rate": 0.012
         },
         "5315": {
             "number": 5315,
@@ -1871,17 +1871,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0157
         },
-        "4959": {
-            "number": 4959,
-            "name": "井上 忠政",
-            "race_count": 256,
-            "changed_race_count": 22,
-            "changed_race_rate": 0.0859,
-            "outer_race_count": 12,
-            "outer_race_rate": 0.0469,
-            "inner_race_count": 10,
-            "inner_race_rate": 0.0391
-        },
         "3081": {
             "number": 3081,
             "name": "岡本 慎治",
@@ -1926,6 +1915,17 @@
             "inner_race_count": 5,
             "inner_race_rate": 0.0234
         },
+        "4959": {
+            "number": 4959,
+            "name": "井上 忠政",
+            "race_count": 257,
+            "changed_race_count": 22,
+            "changed_race_rate": 0.0856,
+            "outer_race_count": 12,
+            "outer_race_rate": 0.0467,
+            "inner_race_count": 10,
+            "inner_race_rate": 0.0389
+        },
         "3207": {
             "number": 3207,
             "name": "田村 美和",
@@ -1947,17 +1947,6 @@
             "outer_race_rate": 0.0465,
             "inner_race_count": 5,
             "inner_race_rate": 0.0388
-        },
-        "4263": {
-            "number": 4263,
-            "name": "武重 雄介",
-            "race_count": 194,
-            "changed_race_count": 10,
-            "changed_race_rate": 0.0515,
-            "outer_race_count": 9,
-            "outer_race_rate": 0.0464,
-            "inner_race_count": 1,
-            "inner_race_rate": 0.0052
         },
         "5108": {
             "number": 5108,
@@ -1991,6 +1980,17 @@
             "outer_race_rate": 0.0462,
             "inner_race_count": 4,
             "inner_race_rate": 0.0205
+        },
+        "4263": {
+            "number": 4263,
+            "name": "武重 雄介",
+            "race_count": 195,
+            "changed_race_count": 10,
+            "changed_race_rate": 0.0513,
+            "outer_race_count": 9,
+            "outer_race_rate": 0.0462,
+            "inner_race_count": 1,
+            "inner_race_rate": 0.0051
         },
         "3714": {
             "number": 3714,
@@ -2080,17 +2080,6 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.0131
         },
-        "3471": {
-            "number": 3471,
-            "name": "赤峰 和也",
-            "race_count": 175,
-            "changed_race_count": 9,
-            "changed_race_rate": 0.0514,
-            "outer_race_count": 8,
-            "outer_race_rate": 0.0457,
-            "inner_race_count": 1,
-            "inner_race_rate": 0.0057
-        },
         "3973": {
             "number": 3973,
             "name": "崎 利仁",
@@ -2101,6 +2090,17 @@
             "outer_race_rate": 0.0457,
             "inner_race_count": 8,
             "inner_race_rate": 0.0365
+        },
+        "3471": {
+            "number": 3471,
+            "name": "赤峰 和也",
+            "race_count": 176,
+            "changed_race_count": 9,
+            "changed_race_rate": 0.0511,
+            "outer_race_count": 8,
+            "outer_race_rate": 0.0455,
+            "inner_race_count": 1,
+            "inner_race_rate": 0.0057
         },
         "4562": {
             "number": 4562,
@@ -2201,17 +2201,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0135
         },
-        "4258": {
-            "number": 4258,
-            "name": "関根 彰人",
-            "race_count": 201,
-            "changed_race_count": 11,
-            "changed_race_rate": 0.0547,
-            "outer_race_count": 9,
-            "outer_race_rate": 0.0448,
-            "inner_race_count": 2,
-            "inner_race_rate": 0.01
-        },
         "3731": {
             "number": 3731,
             "name": "高濱 芳久",
@@ -2248,6 +2237,17 @@
         "4395": {
             "number": 4395,
             "name": "下河 雅史",
+            "race_count": 202,
+            "changed_race_count": 12,
+            "changed_race_rate": 0.0594,
+            "outer_race_count": 9,
+            "outer_race_rate": 0.0446,
+            "inner_race_count": 3,
+            "inner_race_rate": 0.0149
+        },
+        "4258": {
+            "number": 4258,
+            "name": "関根 彰人",
             "race_count": 202,
             "changed_race_count": 12,
             "changed_race_rate": 0.0594,
@@ -2344,17 +2344,6 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.0175
         },
-        "4237": {
-            "number": 4237,
-            "name": "大峯 豊",
-            "race_count": 251,
-            "changed_race_count": 19,
-            "changed_race_rate": 0.0757,
-            "outer_race_count": 11,
-            "outer_race_rate": 0.0438,
-            "inner_race_count": 8,
-            "inner_race_rate": 0.0319
-        },
         "5103": {
             "number": 5103,
             "name": "芝田 京介",
@@ -2365,6 +2354,17 @@
             "outer_race_rate": 0.0438,
             "inner_race_count": 2,
             "inner_race_rate": 0.0146
+        },
+        "4237": {
+            "number": 4237,
+            "name": "大峯 豊",
+            "race_count": 252,
+            "changed_race_count": 19,
+            "changed_race_rate": 0.0754,
+            "outer_race_count": 11,
+            "outer_race_rate": 0.0437,
+            "inner_race_count": 8,
+            "inner_race_rate": 0.0317
         },
         "3327": {
             "number": 3327,
@@ -2387,17 +2387,6 @@
             "outer_race_rate": 0.0436,
             "inner_race_count": 13,
             "inner_race_rate": 0.0473
-        },
-        "4857": {
-            "number": 4857,
-            "name": "加藤 翔馬",
-            "race_count": 275,
-            "changed_race_count": 17,
-            "changed_race_rate": 0.0618,
-            "outer_race_count": 12,
-            "outer_race_rate": 0.0436,
-            "inner_race_count": 5,
-            "inner_race_rate": 0.0182
         },
         "5221": {
             "number": 5221,
@@ -2442,6 +2431,17 @@
             "outer_race_rate": 0.0435,
             "inner_race_count": 7,
             "inner_race_rate": 0.0277
+        },
+        "4857": {
+            "number": 4857,
+            "name": "加藤 翔馬",
+            "race_count": 276,
+            "changed_race_count": 17,
+            "changed_race_rate": 0.0616,
+            "outer_race_count": 12,
+            "outer_race_rate": 0.0435,
+            "inner_race_count": 5,
+            "inner_race_rate": 0.0181
         },
         "4636": {
             "number": 4636,
@@ -3004,17 +3004,6 @@
             "inner_race_count": 5,
             "inner_race_rate": 0.0286
         },
-        "5036": {
-            "number": 5036,
-            "name": "福田 翔吾",
-            "race_count": 225,
-            "changed_race_count": 19,
-            "changed_race_rate": 0.0844,
-            "outer_race_count": 9,
-            "outer_race_rate": 0.04,
-            "inner_race_count": 10,
-            "inner_race_rate": 0.0444
-        },
         "4875": {
             "number": 4875,
             "name": "大塚 康雅",
@@ -3047,6 +3036,17 @@
             "outer_race_rate": 0.0398,
             "inner_race_count": 7,
             "inner_race_rate": 0.0348
+        },
+        "5036": {
+            "number": 5036,
+            "name": "福田 翔吾",
+            "race_count": 226,
+            "changed_race_count": 19,
+            "changed_race_rate": 0.0841,
+            "outer_race_count": 9,
+            "outer_race_rate": 0.0398,
+            "inner_race_count": 10,
+            "inner_race_rate": 0.0442
         },
         "4976": {
             "number": 4976,
@@ -3092,17 +3092,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0197
         },
-        "4757": {
-            "number": 4757,
-            "name": "山田 祐也",
-            "race_count": 253,
-            "changed_race_count": 14,
-            "changed_race_rate": 0.0553,
-            "outer_race_count": 10,
-            "outer_race_rate": 0.0395,
-            "inner_race_count": 4,
-            "inner_race_rate": 0.0158
-        },
         "4572": {
             "number": 4572,
             "name": "渡部 悟",
@@ -3135,6 +3124,17 @@
             "outer_race_rate": 0.0395,
             "inner_race_count": 5,
             "inner_race_rate": 0.0198
+        },
+        "4757": {
+            "number": 4757,
+            "name": "山田 祐也",
+            "race_count": 254,
+            "changed_race_count": 14,
+            "changed_race_rate": 0.0551,
+            "outer_race_count": 10,
+            "outer_race_rate": 0.0394,
+            "inner_race_count": 4,
+            "inner_race_rate": 0.0157
         },
         "5034": {
             "number": 5034,
@@ -3213,17 +3213,6 @@
             "inner_race_count": 14,
             "inner_race_rate": 0.0547
         },
-        "4158": {
-            "number": 4158,
-            "name": "木場 雄二郎",
-            "race_count": 205,
-            "changed_race_count": 15,
-            "changed_race_rate": 0.0732,
-            "outer_race_count": 8,
-            "outer_race_rate": 0.039,
-            "inner_race_count": 7,
-            "inner_race_rate": 0.0341
-        },
         "4045": {
             "number": 4045,
             "name": "佐々木 裕美",
@@ -3267,6 +3256,17 @@
             "outer_race_rate": 0.0389,
             "inner_race_count": 7,
             "inner_race_rate": 0.0389
+        },
+        "4158": {
+            "number": 4158,
+            "name": "木場 雄二郎",
+            "race_count": 206,
+            "changed_race_count": 15,
+            "changed_race_rate": 0.0728,
+            "outer_race_count": 8,
+            "outer_race_rate": 0.0388,
+            "inner_race_count": 7,
+            "inner_race_rate": 0.034
         },
         "4361": {
             "number": 4361,
@@ -3565,17 +3565,6 @@
             "inner_race_count": 5,
             "inner_race_rate": 0.0311
         },
-        "4331": {
-            "number": 4331,
-            "name": "三好 勇人",
-            "race_count": 242,
-            "changed_race_count": 14,
-            "changed_race_rate": 0.0579,
-            "outer_race_count": 9,
-            "outer_race_rate": 0.0372,
-            "inner_race_count": 5,
-            "inner_race_rate": 0.0207
-        },
         "4356": {
             "number": 4356,
             "name": "長岡 良也",
@@ -3630,6 +3619,17 @@
             "outer_race_rate": 0.037,
             "inner_race_count": 3,
             "inner_race_rate": 0.0185
+        },
+        "4331": {
+            "number": 4331,
+            "name": "三好 勇人",
+            "race_count": 244,
+            "changed_race_count": 14,
+            "changed_race_rate": 0.0574,
+            "outer_race_count": 9,
+            "outer_race_rate": 0.0369,
+            "inner_race_count": 5,
+            "inner_race_rate": 0.0205
         },
         "5398": {
             "number": 5398,
@@ -3697,28 +3697,6 @@
             "inner_race_count": 4,
             "inner_race_rate": 0.0182
         },
-        "3747": {
-            "number": 3747,
-            "name": "國崎 良春",
-            "race_count": 220,
-            "changed_race_count": 12,
-            "changed_race_rate": 0.0545,
-            "outer_race_count": 8,
-            "outer_race_rate": 0.0364,
-            "inner_race_count": 4,
-            "inner_race_rate": 0.0182
-        },
-        "3898": {
-            "number": 3898,
-            "name": "平田 忠則",
-            "race_count": 247,
-            "changed_race_count": 20,
-            "changed_race_rate": 0.081,
-            "outer_race_count": 9,
-            "outer_race_rate": 0.0364,
-            "inner_race_count": 11,
-            "inner_race_rate": 0.0445
-        },
         "4904": {
             "number": 4904,
             "name": "松本 一毅",
@@ -3763,6 +3741,17 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0155
         },
+        "3747": {
+            "number": 3747,
+            "name": "國崎 良春",
+            "race_count": 221,
+            "changed_race_count": 12,
+            "changed_race_rate": 0.0543,
+            "outer_race_count": 8,
+            "outer_race_rate": 0.0362,
+            "inner_race_count": 4,
+            "inner_race_rate": 0.0181
+        },
         "5269": {
             "number": 5269,
             "name": "山口 晃朋",
@@ -3784,6 +3773,17 @@
             "outer_race_rate": 0.0362,
             "inner_race_count": 6,
             "inner_race_rate": 0.0271
+        },
+        "3898": {
+            "number": 3898,
+            "name": "平田 忠則",
+            "race_count": 249,
+            "changed_race_count": 20,
+            "changed_race_rate": 0.0803,
+            "outer_race_count": 9,
+            "outer_race_rate": 0.0361,
+            "inner_race_count": 11,
+            "inner_race_rate": 0.0442
         },
         "4196": {
             "number": 4196,
@@ -3843,11 +3843,11 @@
         "5278": {
             "number": 5278,
             "name": "田中 駿兵",
-            "race_count": 250,
+            "race_count": 251,
             "changed_race_count": 10,
-            "changed_race_rate": 0.04,
+            "changed_race_rate": 0.0398,
             "outer_race_count": 9,
-            "outer_race_rate": 0.036,
+            "outer_race_rate": 0.0359,
             "inner_race_count": 1,
             "inner_race_rate": 0.004
         },
@@ -3884,17 +3884,6 @@
             "inner_race_count": 7,
             "inner_race_rate": 0.0419
         },
-        "4682": {
-            "number": 4682,
-            "name": "大上 卓人",
-            "race_count": 251,
-            "changed_race_count": 16,
-            "changed_race_rate": 0.0637,
-            "outer_race_count": 9,
-            "outer_race_rate": 0.0359,
-            "inner_race_count": 7,
-            "inner_race_rate": 0.0279
-        },
         "4407": {
             "number": 4407,
             "name": "鹿島 敏弘",
@@ -3917,6 +3906,17 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0153
         },
+        "4682": {
+            "number": 4682,
+            "name": "大上 卓人",
+            "race_count": 252,
+            "changed_race_count": 16,
+            "changed_race_rate": 0.0635,
+            "outer_race_count": 9,
+            "outer_race_rate": 0.0357,
+            "inner_race_count": 7,
+            "inner_race_rate": 0.0278
+        },
         "4264": {
             "number": 4264,
             "name": "長尾 章平",
@@ -3938,17 +3938,6 @@
             "outer_race_rate": 0.0356,
             "inner_race_count": 4,
             "inner_race_rate": 0.0178
-        },
-        "4344": {
-            "number": 4344,
-            "name": "新田 雄史",
-            "race_count": 197,
-            "changed_race_count": 13,
-            "changed_race_rate": 0.066,
-            "outer_race_count": 7,
-            "outer_race_rate": 0.0355,
-            "inner_race_count": 6,
-            "inner_race_rate": 0.0305
         },
         "5399": {
             "number": 5399,
@@ -4004,6 +3993,17 @@
             "outer_race_rate": 0.0354,
             "inner_race_count": 3,
             "inner_race_rate": 0.0152
+        },
+        "4344": {
+            "number": 4344,
+            "name": "新田 雄史",
+            "race_count": 198,
+            "changed_race_count": 13,
+            "changed_race_rate": 0.0657,
+            "outer_race_count": 7,
+            "outer_race_rate": 0.0354,
+            "inner_race_count": 6,
+            "inner_race_rate": 0.0303
         },
         "4442": {
             "number": 4442,
@@ -4555,6 +4555,17 @@
             "inner_race_count": 4,
             "inner_race_rate": 0.0226
         },
+        "3362": {
+            "number": 3362,
+            "name": "間嶋 仁志",
+            "race_count": 177,
+            "changed_race_count": 22,
+            "changed_race_rate": 0.1243,
+            "outer_race_count": 6,
+            "outer_race_rate": 0.0339,
+            "inner_race_count": 16,
+            "inner_race_rate": 0.0904
+        },
         "4413": {
             "number": 4413,
             "name": "水摩 敦",
@@ -4621,28 +4632,6 @@
             "inner_race_count": 8,
             "inner_race_rate": 0.0383
         },
-        "4383": {
-            "number": 4383,
-            "name": "竹田 吉行",
-            "race_count": 239,
-            "changed_race_count": 10,
-            "changed_race_rate": 0.0418,
-            "outer_race_count": 8,
-            "outer_race_rate": 0.0335,
-            "inner_race_count": 2,
-            "inner_race_rate": 0.0084
-        },
-        "3473": {
-            "number": 3473,
-            "name": "石川 真二",
-            "race_count": 239,
-            "changed_race_count": 26,
-            "changed_race_rate": 0.1088,
-            "outer_race_count": 8,
-            "outer_race_rate": 0.0335,
-            "inner_race_count": 18,
-            "inner_race_rate": 0.0753
-        },
         "4319": {
             "number": 4319,
             "name": "三宅 潤",
@@ -4664,6 +4653,17 @@
             "outer_race_rate": 0.0335,
             "inner_race_count": 2,
             "inner_race_rate": 0.0096
+        },
+        "4444": {
+            "number": 4444,
+            "name": "桐生 順平",
+            "race_count": 209,
+            "changed_race_count": 17,
+            "changed_race_rate": 0.0813,
+            "outer_race_count": 7,
+            "outer_race_rate": 0.0335,
+            "inner_race_count": 10,
+            "inner_race_rate": 0.0478
         },
         "4877": {
             "number": 4877,
@@ -4698,6 +4698,17 @@
             "inner_race_count": 8,
             "inner_race_rate": 0.0333
         },
+        "3473": {
+            "number": 3473,
+            "name": "石川 真二",
+            "race_count": 240,
+            "changed_race_count": 26,
+            "changed_race_rate": 0.1083,
+            "outer_race_count": 8,
+            "outer_race_rate": 0.0333,
+            "inner_race_count": 18,
+            "inner_race_rate": 0.075
+        },
         "4723": {
             "number": 4723,
             "name": "寺島 吉彦",
@@ -4730,6 +4741,17 @@
             "outer_race_rate": 0.0332,
             "inner_race_count": 9,
             "inner_race_rate": 0.0427
+        },
+        "4383": {
+            "number": 4383,
+            "name": "竹田 吉行",
+            "race_count": 241,
+            "changed_race_count": 10,
+            "changed_race_rate": 0.0415,
+            "outer_race_count": 8,
+            "outer_race_rate": 0.0332,
+            "inner_race_count": 2,
+            "inner_race_rate": 0.0083
         },
         "4540": {
             "number": 4540,
@@ -4786,17 +4808,6 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.011
         },
-        "3814": {
-            "number": 3814,
-            "name": "金子 貴志",
-            "race_count": 212,
-            "changed_race_count": 10,
-            "changed_race_rate": 0.0472,
-            "outer_race_count": 7,
-            "outer_race_rate": 0.033,
-            "inner_race_count": 3,
-            "inner_race_rate": 0.0142
-        },
         "3875": {
             "number": 3875,
             "name": "廣中 良一",
@@ -4807,6 +4818,17 @@
             "outer_race_rate": 0.0329,
             "inner_race_count": 7,
             "inner_race_rate": 0.0329
+        },
+        "3814": {
+            "number": 3814,
+            "name": "金子 貴志",
+            "race_count": 213,
+            "changed_race_count": 10,
+            "changed_race_rate": 0.0469,
+            "outer_race_count": 7,
+            "outer_race_rate": 0.0329,
+            "inner_race_count": 3,
+            "inner_race_rate": 0.0141
         },
         "3986": {
             "number": 3986,
@@ -4863,17 +4885,6 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.0093
         },
-        "4980": {
-            "number": 4980,
-            "name": "佐々木 完太",
-            "race_count": 245,
-            "changed_race_count": 12,
-            "changed_race_rate": 0.049,
-            "outer_race_count": 8,
-            "outer_race_rate": 0.0327,
-            "inner_race_count": 4,
-            "inner_race_rate": 0.0163
-        },
         "3606": {
             "number": 3606,
             "name": "川北 浩貴",
@@ -4929,6 +4940,17 @@
             "inner_race_count": 6,
             "inner_race_rate": 0.0326
         },
+        "4980": {
+            "number": 4980,
+            "name": "佐々木 完太",
+            "race_count": 246,
+            "changed_race_count": 12,
+            "changed_race_rate": 0.0488,
+            "outer_race_count": 8,
+            "outer_race_rate": 0.0325,
+            "inner_race_count": 4,
+            "inner_race_rate": 0.0163
+        },
         "5433": {
             "number": 5433,
             "name": "米本 圭佑",
@@ -4950,17 +4972,6 @@
             "outer_race_rate": 0.0324,
             "inner_race_count": 5,
             "inner_race_rate": 0.027
-        },
-        "4553": {
-            "number": 4553,
-            "name": "坪口 竜也",
-            "race_count": 216,
-            "changed_race_count": 10,
-            "changed_race_rate": 0.0463,
-            "outer_race_count": 7,
-            "outer_race_rate": 0.0324,
-            "inner_race_count": 3,
-            "inner_race_rate": 0.0139
         },
         "4384": {
             "number": 4384,
@@ -5016,6 +5027,17 @@
             "outer_race_rate": 0.0323,
             "inner_race_count": 2,
             "inner_race_rate": 0.0092
+        },
+        "4553": {
+            "number": 4553,
+            "name": "坪口 竜也",
+            "race_count": 217,
+            "changed_race_count": 10,
+            "changed_race_rate": 0.0461,
+            "outer_race_count": 7,
+            "outer_race_rate": 0.0323,
+            "inner_race_count": 3,
+            "inner_race_rate": 0.0138
         },
         "4439": {
             "number": 4439,
@@ -5259,17 +5281,6 @@
             "inner_race_count": 4,
             "inner_race_rate": 0.0209
         },
-        "4040": {
-            "number": 4040,
-            "name": "廣瀬 将亨",
-            "race_count": 255,
-            "changed_race_count": 16,
-            "changed_race_rate": 0.0627,
-            "outer_race_count": 8,
-            "outer_race_rate": 0.0314,
-            "inner_race_count": 8,
-            "inner_race_rate": 0.0314
-        },
         "4224": {
             "number": 4224,
             "name": "大橋 栄里佳",
@@ -5324,6 +5335,17 @@
             "outer_race_rate": 0.0313,
             "inner_race_count": 3,
             "inner_race_rate": 0.0156
+        },
+        "4040": {
+            "number": 4040,
+            "name": "廣瀬 将亨",
+            "race_count": 256,
+            "changed_race_count": 16,
+            "changed_race_rate": 0.0625,
+            "outer_race_count": 8,
+            "outer_race_rate": 0.0313,
+            "inner_race_count": 8,
+            "inner_race_rate": 0.0313
         },
         "5296": {
             "number": 5296,
@@ -5820,17 +5842,6 @@
             "inner_race_count": 4,
             "inner_race_rate": 0.0199
         },
-        "4803": {
-            "number": 4803,
-            "name": "飯田 庄吾",
-            "race_count": 168,
-            "changed_race_count": 11,
-            "changed_race_rate": 0.0655,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0298,
-            "inner_race_count": 6,
-            "inner_race_rate": 0.0357
-        },
         "5111": {
             "number": 5111,
             "name": "三村 岳人",
@@ -5852,6 +5863,17 @@
             "outer_race_rate": 0.0296,
             "inner_race_count": 5,
             "inner_race_rate": 0.0246
+        },
+        "4803": {
+            "number": 4803,
+            "name": "飯田 庄吾",
+            "race_count": 169,
+            "changed_race_count": 11,
+            "changed_race_rate": 0.0651,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0296,
+            "inner_race_count": 6,
+            "inner_race_rate": 0.0355
         },
         "3499": {
             "number": 3499,
@@ -6106,17 +6128,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0123
         },
-        "4444": {
-            "number": 4444,
-            "name": "桐生 順平",
-            "race_count": 208,
-            "changed_race_count": 16,
-            "changed_race_rate": 0.0769,
-            "outer_race_count": 6,
-            "outer_race_rate": 0.0288,
-            "inner_race_count": 10,
-            "inner_race_rate": 0.0481
-        },
         "4514": {
             "number": 4514,
             "name": "上條 嘉嗣",
@@ -6204,17 +6215,6 @@
             "outer_race_rate": 0.0284,
             "inner_race_count": 8,
             "inner_race_rate": 0.0455
-        },
-        "3362": {
-            "number": 3362,
-            "name": "間嶋 仁志",
-            "race_count": 176,
-            "changed_race_count": 21,
-            "changed_race_rate": 0.1193,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0284,
-            "inner_race_count": 16,
-            "inner_race_rate": 0.0909
         },
         "4871": {
             "number": 4871,
@@ -6315,17 +6315,6 @@
             "inner_race_count": 11,
             "inner_race_rate": 0.0442
         },
-        "4927": {
-            "number": 4927,
-            "name": "関野 文",
-            "race_count": 249,
-            "changed_race_count": 15,
-            "changed_race_rate": 0.0602,
-            "outer_race_count": 7,
-            "outer_race_rate": 0.0281,
-            "inner_race_count": 8,
-            "inner_race_rate": 0.0321
-        },
         "4207": {
             "number": 4207,
             "name": "松下 一也",
@@ -6348,16 +6337,16 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.0093
         },
-        "5358": {
-            "number": 5358,
-            "name": "増本 杏珠",
-            "race_count": 143,
-            "changed_race_count": 6,
-            "changed_race_rate": 0.042,
-            "outer_race_count": 4,
+        "4927": {
+            "number": 4927,
+            "name": "関野 文",
+            "race_count": 250,
+            "changed_race_count": 15,
+            "changed_race_rate": 0.06,
+            "outer_race_count": 7,
             "outer_race_rate": 0.028,
-            "inner_race_count": 2,
-            "inner_race_rate": 0.014
+            "inner_race_count": 8,
+            "inner_race_rate": 0.032
         },
         "5239": {
             "number": 5239,
@@ -6425,17 +6414,6 @@
             "inner_race_count": 4,
             "inner_race_rate": 0.0185
         },
-        "4527": {
-            "number": 4527,
-            "name": "高野 心吾",
-            "race_count": 180,
-            "changed_race_count": 13,
-            "changed_race_rate": 0.0722,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0278,
-            "inner_race_count": 8,
-            "inner_race_rate": 0.0444
-        },
         "4941": {
             "number": 4941,
             "name": "孫崎 百世",
@@ -6458,6 +6436,17 @@
             "inner_race_count": 21,
             "inner_race_rate": 0.0972
         },
+        "5358": {
+            "number": 5358,
+            "name": "増本 杏珠",
+            "race_count": 144,
+            "changed_race_count": 6,
+            "changed_race_rate": 0.0417,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.0278,
+            "inner_race_count": 2,
+            "inner_race_rate": 0.0139
+        },
         "3743": {
             "number": 3743,
             "name": "林 美憲",
@@ -6468,17 +6457,6 @@
             "outer_race_rate": 0.0277,
             "inner_race_count": 10,
             "inner_race_rate": 0.0395
-        },
-        "4719": {
-            "number": 4719,
-            "name": "上條 暢嵩",
-            "race_count": 253,
-            "changed_race_count": 13,
-            "changed_race_rate": 0.0514,
-            "outer_race_count": 7,
-            "outer_race_rate": 0.0277,
-            "inner_race_count": 6,
-            "inner_race_rate": 0.0237
         },
         "3508": {
             "number": 3508,
@@ -6523,6 +6501,28 @@
             "outer_race_rate": 0.0276,
             "inner_race_count": 2,
             "inner_race_rate": 0.0138
+        },
+        "4719": {
+            "number": 4719,
+            "name": "上條 暢嵩",
+            "race_count": 254,
+            "changed_race_count": 13,
+            "changed_race_rate": 0.0512,
+            "outer_race_count": 7,
+            "outer_race_rate": 0.0276,
+            "inner_race_count": 6,
+            "inner_race_rate": 0.0236
+        },
+        "4527": {
+            "number": 4527,
+            "name": "高野 心吾",
+            "race_count": 181,
+            "changed_race_count": 13,
+            "changed_race_rate": 0.0718,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0276,
+            "inner_race_count": 8,
+            "inner_race_rate": 0.0442
         },
         "3776": {
             "number": 3776,
@@ -6604,35 +6604,24 @@
         "4503": {
             "number": 4503,
             "name": "上野 真之介",
-            "race_count": 256,
+            "race_count": 257,
             "changed_race_count": 23,
-            "changed_race_rate": 0.0898,
+            "changed_race_rate": 0.0895,
             "outer_race_count": 7,
-            "outer_race_rate": 0.0273,
+            "outer_race_rate": 0.0272,
             "inner_race_count": 16,
-            "inner_race_rate": 0.0625
+            "inner_race_rate": 0.0623
         },
         "3422": {
             "number": 3422,
             "name": "服部 幸男",
-            "race_count": 257,
+            "race_count": 258,
             "changed_race_count": 10,
-            "changed_race_rate": 0.0389,
+            "changed_race_rate": 0.0388,
             "outer_race_count": 7,
-            "outer_race_rate": 0.0272,
+            "outer_race_rate": 0.0271,
             "inner_race_count": 3,
-            "inner_race_rate": 0.0117
-        },
-        "5369": {
-            "number": 5369,
-            "name": "岡崎 凪汰",
-            "race_count": 184,
-            "changed_race_count": 11,
-            "changed_race_rate": 0.0598,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0272,
-            "inner_race_count": 6,
-            "inner_race_rate": 0.0326
+            "inner_race_rate": 0.0116
         },
         "5139": {
             "number": 5139,
@@ -6677,6 +6666,17 @@
             "outer_race_rate": 0.027,
             "inner_race_count": 5,
             "inner_race_rate": 0.0225
+        },
+        "5369": {
+            "number": 5369,
+            "name": "岡崎 凪汰",
+            "race_count": 185,
+            "changed_race_count": 11,
+            "changed_race_rate": 0.0595,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.027,
+            "inner_race_count": 6,
+            "inner_race_rate": 0.0324
         },
         "4419": {
             "number": 4419,
@@ -6744,17 +6744,6 @@
             "inner_race_count": 15,
             "inner_race_rate": 0.0503
         },
-        "4205": {
-            "number": 4205,
-            "name": "山口 剛",
-            "race_count": 224,
-            "changed_race_count": 13,
-            "changed_race_rate": 0.058,
-            "outer_race_count": 6,
-            "outer_race_rate": 0.0268,
-            "inner_race_count": 7,
-            "inner_race_rate": 0.0313
-        },
         "4134": {
             "number": 4134,
             "name": "杉山 貴博",
@@ -6787,6 +6776,17 @@
             "outer_race_rate": 0.0267,
             "inner_race_count": 1,
             "inner_race_rate": 0.0044
+        },
+        "4205": {
+            "number": 4205,
+            "name": "山口 剛",
+            "race_count": 225,
+            "changed_race_count": 13,
+            "changed_race_rate": 0.0578,
+            "outer_race_count": 6,
+            "outer_race_rate": 0.0267,
+            "inner_race_count": 7,
+            "inner_race_rate": 0.0311
         },
         "5325": {
             "number": 5325,
@@ -6997,17 +6997,6 @@
             "inner_race_count": 0,
             "inner_race_rate": 0
         },
-        "3538": {
-            "number": 3538,
-            "name": "菊池 峰晴",
-            "race_count": 114,
-            "changed_race_count": 10,
-            "changed_race_rate": 0.0877,
-            "outer_race_count": 3,
-            "outer_race_rate": 0.0263,
-            "inner_race_count": 7,
-            "inner_race_rate": 0.0614
-        },
         "5227": {
             "number": 5227,
             "name": "川原 愛未",
@@ -7052,17 +7041,6 @@
             "inner_race_count": 7,
             "inner_race_rate": 0.0366
         },
-        "3385": {
-            "number": 3385,
-            "name": "渡邉 睦広",
-            "race_count": 229,
-            "changed_race_count": 13,
-            "changed_race_rate": 0.0568,
-            "outer_race_count": 6,
-            "outer_race_rate": 0.0262,
-            "inner_race_count": 7,
-            "inner_race_rate": 0.0306
-        },
         "4067": {
             "number": 4067,
             "name": "永井 源",
@@ -7085,6 +7063,17 @@
             "inner_race_count": 8,
             "inner_race_rate": 0.0348
         },
+        "3385": {
+            "number": 3385,
+            "name": "渡邉 睦広",
+            "race_count": 230,
+            "changed_race_count": 13,
+            "changed_race_rate": 0.0565,
+            "outer_race_count": 6,
+            "outer_race_rate": 0.0261,
+            "inner_race_count": 7,
+            "inner_race_rate": 0.0304
+        },
         "5175": {
             "number": 5175,
             "name": "島崎 丈一朗",
@@ -7095,6 +7084,17 @@
             "outer_race_rate": 0.0261,
             "inner_race_count": 6,
             "inner_race_rate": 0.0392
+        },
+        "3538": {
+            "number": 3538,
+            "name": "菊池 峰晴",
+            "race_count": 115,
+            "changed_race_count": 10,
+            "changed_race_rate": 0.087,
+            "outer_race_count": 3,
+            "outer_race_rate": 0.0261,
+            "inner_race_count": 7,
+            "inner_race_rate": 0.0609
         },
         "3742": {
             "number": 3742,
@@ -7129,17 +7129,6 @@
             "inner_race_count": 10,
             "inner_race_rate": 0.0518
         },
-        "4932": {
-            "number": 4932,
-            "name": "新開 航",
-            "race_count": 232,
-            "changed_race_count": 9,
-            "changed_race_rate": 0.0388,
-            "outer_race_count": 6,
-            "outer_race_rate": 0.0259,
-            "inner_race_count": 3,
-            "inner_race_rate": 0.0129
-        },
         "3519": {
             "number": 3519,
             "name": "冨田 秀幸",
@@ -7172,6 +7161,17 @@
             "outer_race_rate": 0.0259,
             "inner_race_count": 1,
             "inner_race_rate": 0.0052
+        },
+        "4932": {
+            "number": 4932,
+            "name": "新開 航",
+            "race_count": 233,
+            "changed_race_count": 9,
+            "changed_race_rate": 0.0386,
+            "outer_race_count": 6,
+            "outer_race_rate": 0.0258,
+            "inner_race_count": 3,
+            "inner_race_rate": 0.0129
         },
         "3202": {
             "number": 3202,
@@ -7712,28 +7712,6 @@
             "inner_race_count": 4,
             "inner_race_rate": 0.0245
         },
-        "3467": {
-            "number": 3467,
-            "name": "森 弘行",
-            "race_count": 163,
-            "changed_race_count": 8,
-            "changed_race_rate": 0.0491,
-            "outer_race_count": 4,
-            "outer_race_rate": 0.0245,
-            "inner_race_count": 4,
-            "inner_race_rate": 0.0245
-        },
-        "4418": {
-            "number": 4418,
-            "name": "茅原 悠紀",
-            "race_count": 245,
-            "changed_race_count": 19,
-            "changed_race_rate": 0.0776,
-            "outer_race_count": 6,
-            "outer_race_rate": 0.0245,
-            "inner_race_count": 13,
-            "inner_race_rate": 0.0531
-        },
         "3441": {
             "number": 3441,
             "name": "土屋 太朗",
@@ -7766,6 +7744,28 @@
             "outer_race_rate": 0.0244,
             "inner_race_count": 3,
             "inner_race_rate": 0.0244
+        },
+        "3467": {
+            "number": 3467,
+            "name": "森 弘行",
+            "race_count": 164,
+            "changed_race_count": 8,
+            "changed_race_rate": 0.0488,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.0244,
+            "inner_race_count": 4,
+            "inner_race_rate": 0.0244
+        },
+        "4418": {
+            "number": 4418,
+            "name": "茅原 悠紀",
+            "race_count": 246,
+            "changed_race_count": 19,
+            "changed_race_rate": 0.0772,
+            "outer_race_count": 6,
+            "outer_race_rate": 0.0244,
+            "inner_race_count": 13,
+            "inner_race_rate": 0.0528
         },
         "5113": {
             "number": 5113,
@@ -7998,28 +7998,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0144
         },
-        "4974": {
-            "number": 4974,
-            "name": "安井 瑞紀",
-            "race_count": 251,
-            "changed_race_count": 11,
-            "changed_race_rate": 0.0438,
-            "outer_race_count": 6,
-            "outer_race_rate": 0.0239,
-            "inner_race_count": 5,
-            "inner_race_rate": 0.0199
-        },
-        "4236": {
-            "number": 4236,
-            "name": "松村 敏",
-            "race_count": 251,
-            "changed_race_count": 13,
-            "changed_race_rate": 0.0518,
-            "outer_race_count": 6,
-            "outer_race_rate": 0.0239,
-            "inner_race_count": 7,
-            "inner_race_rate": 0.0279
-        },
         "3813": {
             "number": 3813,
             "name": "佐藤 大介",
@@ -8041,6 +8019,17 @@
             "outer_race_rate": 0.0238,
             "inner_race_count": 7,
             "inner_race_rate": 0.0333
+        },
+        "4974": {
+            "number": 4974,
+            "name": "安井 瑞紀",
+            "race_count": 252,
+            "changed_race_count": 11,
+            "changed_race_rate": 0.0437,
+            "outer_race_count": 6,
+            "outer_race_rate": 0.0238,
+            "inner_race_count": 5,
+            "inner_race_rate": 0.0198
         },
         "5429": {
             "number": 5429,
@@ -8107,6 +8096,17 @@
             "outer_race_rate": 0.0237,
             "inner_race_count": 9,
             "inner_race_rate": 0.0427
+        },
+        "4236": {
+            "number": 4236,
+            "name": "松村 敏",
+            "race_count": 253,
+            "changed_race_count": 13,
+            "changed_race_rate": 0.0514,
+            "outer_race_count": 6,
+            "outer_race_rate": 0.0237,
+            "inner_race_count": 7,
+            "inner_race_rate": 0.0277
         },
         "5013": {
             "number": 5013,
@@ -8331,13 +8331,13 @@
         "4350": {
             "number": 4350,
             "name": "篠崎 元志",
-            "race_count": 257,
+            "race_count": 258,
             "changed_race_count": 17,
-            "changed_race_rate": 0.0661,
+            "changed_race_rate": 0.0659,
             "outer_race_count": 6,
             "outer_race_rate": 0.0233,
             "inner_race_count": 11,
-            "inner_race_rate": 0.0428
+            "inner_race_rate": 0.0426
         },
         "4103": {
             "number": 4103,
@@ -8427,17 +8427,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0172
         },
-        "4254": {
-            "number": 4254,
-            "name": "川島 圭司",
-            "race_count": 174,
-            "changed_race_count": 5,
-            "changed_race_rate": 0.0287,
-            "outer_race_count": 4,
-            "outer_race_rate": 0.023,
-            "inner_race_count": 1,
-            "inner_race_rate": 0.0057
-        },
         "3812": {
             "number": 3812,
             "name": "山崎 聖司",
@@ -8482,6 +8471,17 @@
             "inner_race_count": 10,
             "inner_race_rate": 0.0571
         },
+        "4254": {
+            "number": 4254,
+            "name": "川島 圭司",
+            "race_count": 175,
+            "changed_race_count": 5,
+            "changed_race_rate": 0.0286,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.0229,
+            "inner_race_count": 1,
+            "inner_race_rate": 0.0057
+        },
         "4727": {
             "number": 4727,
             "name": "安部 慎一",
@@ -8525,17 +8525,6 @@
             "outer_race_rate": 0.0227,
             "inner_race_count": 6,
             "inner_race_rate": 0.0341
-        },
-        "4108": {
-            "number": 4108,
-            "name": "吉村 正明",
-            "race_count": 220,
-            "changed_race_count": 11,
-            "changed_race_rate": 0.05,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0227,
-            "inner_race_count": 6,
-            "inner_race_rate": 0.0273
         },
         "3859": {
             "number": 3859,
@@ -8602,6 +8591,17 @@
             "outer_race_rate": 0.0226,
             "inner_race_count": 2,
             "inner_race_rate": 0.009
+        },
+        "4108": {
+            "number": 4108,
+            "name": "吉村 正明",
+            "race_count": 221,
+            "changed_race_count": 11,
+            "changed_race_rate": 0.0498,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0226,
+            "inner_race_count": 6,
+            "inner_race_rate": 0.0271
         },
         "4832": {
             "number": 4832,
@@ -8713,17 +8713,6 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.009
         },
-        "4044": {
-            "number": 4044,
-            "name": "湯川 浩司",
-            "race_count": 223,
-            "changed_race_count": 13,
-            "changed_race_rate": 0.0583,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0224,
-            "inner_race_count": 8,
-            "inner_race_rate": 0.0359
-        },
         "4845": {
             "number": 4845,
             "name": "前田 紗希",
@@ -8767,6 +8756,17 @@
             "outer_race_rate": 0.0223,
             "inner_race_count": 7,
             "inner_race_rate": 0.0391
+        },
+        "4044": {
+            "number": 4044,
+            "name": "湯川 浩司",
+            "race_count": 224,
+            "changed_race_count": 13,
+            "changed_race_rate": 0.058,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0223,
+            "inner_race_count": 8,
+            "inner_race_rate": 0.0357
         },
         "4895": {
             "number": 4895,
@@ -8823,17 +8823,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0133
         },
-        "4489": {
-            "number": 4489,
-            "name": "岩川 仁士",
-            "race_count": 225,
-            "changed_race_count": 10,
-            "changed_race_rate": 0.0444,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0222,
-            "inner_race_count": 5,
-            "inner_race_rate": 0.0222
-        },
         "4689": {
             "number": 4689,
             "name": "豊田 結",
@@ -8859,9 +8848,9 @@
         "4376": {
             "number": 4376,
             "name": "藤田 靖弘",
-            "race_count": 271,
+            "race_count": 272,
             "changed_race_count": 12,
-            "changed_race_rate": 0.0443,
+            "changed_race_rate": 0.0441,
             "outer_race_count": 6,
             "outer_race_rate": 0.0221,
             "inner_race_count": 6,
@@ -8877,6 +8866,17 @@
             "outer_race_rate": 0.0221,
             "inner_race_count": 4,
             "inner_race_rate": 0.0177
+        },
+        "4489": {
+            "number": 4489,
+            "name": "岩川 仁士",
+            "race_count": 226,
+            "changed_race_count": 10,
+            "changed_race_rate": 0.0442,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0221,
+            "inner_race_count": 5,
+            "inner_race_rate": 0.0221
         },
         "5216": {
             "number": 5216,
@@ -9186,17 +9186,6 @@
             "inner_race_count": 10,
             "inner_race_rate": 0.0435
         },
-        "5189": {
-            "number": 5189,
-            "name": "藤原 早菜",
-            "race_count": 277,
-            "changed_race_count": 9,
-            "changed_race_rate": 0.0325,
-            "outer_race_count": 6,
-            "outer_race_rate": 0.0217,
-            "inner_race_count": 3,
-            "inner_race_rate": 0.0108
-        },
         "3251": {
             "number": 3251,
             "name": "平石 和男",
@@ -9252,17 +9241,6 @@
             "inner_race_count": 9,
             "inner_race_rate": 0.0391
         },
-        "5038": {
-            "number": 5038,
-            "name": "金田 智博",
-            "race_count": 230,
-            "changed_race_count": 18,
-            "changed_race_rate": 0.0783,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0217,
-            "inner_race_count": 13,
-            "inner_race_rate": 0.0565
-        },
         "4797": {
             "number": 4797,
             "name": "中山 将",
@@ -9285,16 +9263,16 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0162
         },
-        "4586": {
-            "number": 4586,
-            "name": "磯部 誠",
-            "race_count": 232,
-            "changed_race_count": 7,
-            "changed_race_rate": 0.0302,
-            "outer_race_count": 5,
+        "5189": {
+            "number": 5189,
+            "name": "藤原 早菜",
+            "race_count": 278,
+            "changed_race_count": 9,
+            "changed_race_rate": 0.0324,
+            "outer_race_count": 6,
             "outer_race_rate": 0.0216,
-            "inner_race_count": 2,
-            "inner_race_rate": 0.0086
+            "inner_race_count": 3,
+            "inner_race_rate": 0.0108
         },
         "5295": {
             "number": 5295,
@@ -9351,6 +9329,28 @@
             "inner_race_count": 15,
             "inner_race_rate": 0.0649
         },
+        "5038": {
+            "number": 5038,
+            "name": "金田 智博",
+            "race_count": 232,
+            "changed_race_count": 18,
+            "changed_race_rate": 0.0776,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0216,
+            "inner_race_count": 13,
+            "inner_race_rate": 0.056
+        },
+        "4586": {
+            "number": 4586,
+            "name": "磯部 誠",
+            "race_count": 233,
+            "changed_race_count": 7,
+            "changed_race_rate": 0.03,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0215,
+            "inner_race_count": 2,
+            "inner_race_rate": 0.0086
+        },
         "5263": {
             "number": 5263,
             "name": "花田 凱成",
@@ -9394,17 +9394,6 @@
             "outer_race_rate": 0.0214,
             "inner_race_count": 1,
             "inner_race_rate": 0.0053
-        },
-        "4137": {
-            "number": 4137,
-            "name": "君島 秀三",
-            "race_count": 281,
-            "changed_race_count": 11,
-            "changed_race_rate": 0.0391,
-            "outer_race_count": 6,
-            "outer_race_rate": 0.0214,
-            "inner_race_count": 5,
-            "inner_race_rate": 0.0178
         },
         "5105": {
             "number": 5105,
@@ -9471,6 +9460,17 @@
             "outer_race_rate": 0.0212,
             "inner_race_count": 1,
             "inner_race_rate": 0.0053
+        },
+        "4137": {
+            "number": 4137,
+            "name": "君島 秀三",
+            "race_count": 283,
+            "changed_race_count": 11,
+            "changed_race_rate": 0.0389,
+            "outer_race_count": 6,
+            "outer_race_rate": 0.0212,
+            "inner_race_count": 5,
+            "inner_race_rate": 0.0177
         },
         "3484": {
             "number": 3484,
@@ -9582,17 +9582,6 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.0105
         },
-        "4856": {
-            "number": 4856,
-            "name": "豊田 健士郎",
-            "race_count": 287,
-            "changed_race_count": 14,
-            "changed_race_rate": 0.0488,
-            "outer_race_count": 6,
-            "outer_race_rate": 0.0209,
-            "inner_race_count": 8,
-            "inner_race_rate": 0.0279
-        },
         "5382": {
             "number": 5382,
             "name": "山下 心一",
@@ -9615,16 +9604,16 @@
             "inner_race_count": 7,
             "inner_race_rate": 0.0366
         },
-        "5161": {
-            "number": 5161,
-            "name": "登玉 隼百",
-            "race_count": 192,
-            "changed_race_count": 4,
-            "changed_race_rate": 0.0208,
-            "outer_race_count": 4,
+        "4856": {
+            "number": 4856,
+            "name": "豊田 健士郎",
+            "race_count": 288,
+            "changed_race_count": 14,
+            "changed_race_rate": 0.0486,
+            "outer_race_count": 6,
             "outer_race_rate": 0.0208,
-            "inner_race_count": 0,
-            "inner_race_rate": 0
+            "inner_race_count": 8,
+            "inner_race_rate": 0.0278
         },
         "4664": {
             "number": 4664,
@@ -9747,6 +9736,17 @@
             "inner_race_count": 8,
             "inner_race_rate": 0.0412
         },
+        "5161": {
+            "number": 5161,
+            "name": "登玉 隼百",
+            "race_count": 194,
+            "changed_race_count": 4,
+            "changed_race_rate": 0.0206,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.0206,
+            "inner_race_count": 0,
+            "inner_race_rate": 0
+        },
         "4432": {
             "number": 4432,
             "name": "黄金井 力良",
@@ -9802,17 +9802,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0205
         },
-        "4182": {
-            "number": 4182,
-            "name": "吉田 和仁",
-            "race_count": 245,
-            "changed_race_count": 8,
-            "changed_race_rate": 0.0327,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0204,
-            "inner_race_count": 3,
-            "inner_race_rate": 0.0122
-        },
         "5249": {
             "number": 5249,
             "name": "三木 晴斗",
@@ -9835,17 +9824,6 @@
             "inner_race_count": 8,
             "inner_race_rate": 0.0408
         },
-        "3959": {
-            "number": 3959,
-            "name": "坪井 康晴",
-            "race_count": 246,
-            "changed_race_count": 12,
-            "changed_race_rate": 0.0488,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0203,
-            "inner_race_count": 7,
-            "inner_race_rate": 0.0285
-        },
         "3974": {
             "number": 3974,
             "name": "深山 祐二",
@@ -9856,6 +9834,17 @@
             "outer_race_rate": 0.0203,
             "inner_race_count": 6,
             "inner_race_rate": 0.0305
+        },
+        "4182": {
+            "number": 4182,
+            "name": "吉田 和仁",
+            "race_count": 246,
+            "changed_race_count": 8,
+            "changed_race_rate": 0.0325,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0203,
+            "inner_race_count": 3,
+            "inner_race_rate": 0.0122
         },
         "5286": {
             "number": 5286,
@@ -9890,6 +9879,17 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0152
         },
+        "3959": {
+            "number": 3959,
+            "name": "坪井 康晴",
+            "race_count": 247,
+            "changed_race_count": 12,
+            "changed_race_rate": 0.0486,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0202,
+            "inner_race_count": 7,
+            "inner_race_rate": 0.0283
+        },
         "4850": {
             "number": 4850,
             "name": "野中 一平",
@@ -9915,17 +9915,6 @@
         "4793": {
             "number": 4793,
             "name": "金子 萌",
-            "race_count": 250,
-            "changed_race_count": 8,
-            "changed_race_rate": 0.032,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.02,
-            "inner_race_count": 3,
-            "inner_race_rate": 0.012
-        },
-        "3905": {
-            "number": 3905,
-            "name": "天野 友和",
             "race_count": 250,
             "changed_race_count": 8,
             "changed_race_rate": 0.032,
@@ -9989,6 +9978,17 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.012
         },
+        "3905": {
+            "number": 3905,
+            "name": "天野 友和",
+            "race_count": 251,
+            "changed_race_count": 8,
+            "changed_race_rate": 0.0319,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0199,
+            "inner_race_count": 3,
+            "inner_race_rate": 0.012
+        },
         "4269": {
             "number": 4269,
             "name": "杉山 裕也",
@@ -10014,13 +10014,13 @@
         "4960": {
             "number": 4960,
             "name": "黒野 元基",
-            "race_count": 252,
+            "race_count": 253,
             "changed_race_count": 18,
-            "changed_race_rate": 0.0714,
+            "changed_race_rate": 0.0711,
             "outer_race_count": 5,
             "outer_race_rate": 0.0198,
             "inner_race_count": 13,
-            "inner_race_rate": 0.0516
+            "inner_race_rate": 0.0514
         },
         "3319": {
             "number": 3319,
@@ -10454,13 +10454,13 @@
         "3783": {
             "number": 3783,
             "name": "瓜生 正義",
-            "race_count": 264,
+            "race_count": 265,
             "changed_race_count": 8,
-            "changed_race_rate": 0.0303,
+            "changed_race_rate": 0.0302,
             "outer_race_count": 5,
             "outer_race_rate": 0.0189,
             "inner_race_count": 3,
-            "inner_race_rate": 0.0114
+            "inner_race_rate": 0.0113
         },
         "4278": {
             "number": 4278,
@@ -10572,17 +10572,6 @@
             "inner_race_count": 6,
             "inner_race_rate": 0.0282
         },
-        "4017": {
-            "number": 4017,
-            "name": "向井 美鈴",
-            "race_count": 213,
-            "changed_race_count": 5,
-            "changed_race_rate": 0.0235,
-            "outer_race_count": 4,
-            "outer_race_rate": 0.0188,
-            "inner_race_count": 1,
-            "inner_race_rate": 0.0047
-        },
         "4124": {
             "number": 4124,
             "name": "池田 雄一",
@@ -10594,17 +10583,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.014
         },
-        "4302": {
-            "number": 4302,
-            "name": "西野 翔太",
-            "race_count": 268,
-            "changed_race_count": 26,
-            "changed_race_rate": 0.097,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0187,
-            "inner_race_count": 21,
-            "inner_race_rate": 0.0784
-        },
         "4120": {
             "number": 4120,
             "name": "柘植 政浩",
@@ -10615,6 +10593,28 @@
             "outer_race_rate": 0.0187,
             "inner_race_count": 3,
             "inner_race_rate": 0.0112
+        },
+        "4017": {
+            "number": 4017,
+            "name": "向井 美鈴",
+            "race_count": 214,
+            "changed_race_count": 5,
+            "changed_race_rate": 0.0234,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.0187,
+            "inner_race_count": 1,
+            "inner_race_rate": 0.0047
+        },
+        "4302": {
+            "number": 4302,
+            "name": "西野 翔太",
+            "race_count": 269,
+            "changed_race_count": 26,
+            "changed_race_rate": 0.0967,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0186,
+            "inner_race_count": 21,
+            "inner_race_rate": 0.0781
         },
         "3627": {
             "number": 3627,
@@ -10660,17 +10660,6 @@
             "inner_race_count": 0,
             "inner_race_rate": 0
         },
-        "5280": {
-            "number": 5280,
-            "name": "廣瀬 凜",
-            "race_count": 271,
-            "changed_race_count": 7,
-            "changed_race_rate": 0.0258,
-            "outer_race_count": 5,
-            "outer_race_rate": 0.0185,
-            "inner_race_count": 2,
-            "inner_race_rate": 0.0074
-        },
         "3656": {
             "number": 3656,
             "name": "伯母 芳恒",
@@ -10703,6 +10692,17 @@
             "outer_race_rate": 0.0184,
             "inner_race_count": 11,
             "inner_race_rate": 0.0507
+        },
+        "5280": {
+            "number": 5280,
+            "name": "廣瀬 凜",
+            "race_count": 272,
+            "changed_race_count": 7,
+            "changed_race_rate": 0.0257,
+            "outer_race_count": 5,
+            "outer_race_rate": 0.0184,
+            "inner_race_count": 2,
+            "inner_race_rate": 0.0074
         },
         "3294": {
             "number": 3294,
@@ -10935,17 +10935,6 @@
             "inner_race_count": 4,
             "inner_race_rate": 0.018
         },
-        "4445": {
-            "number": 4445,
-            "name": "宮地 元輝",
-            "race_count": 222,
-            "changed_race_count": 10,
-            "changed_race_rate": 0.045,
-            "outer_race_count": 4,
-            "outer_race_rate": 0.018,
-            "inner_race_count": 6,
-            "inner_race_rate": 0.027
-        },
         "5265": {
             "number": 5265,
             "name": "大廣 咲季",
@@ -10967,6 +10956,17 @@
             "outer_race_rate": 0.018,
             "inner_race_count": 3,
             "inner_race_rate": 0.0135
+        },
+        "4445": {
+            "number": 4445,
+            "name": "宮地 元輝",
+            "race_count": 223,
+            "changed_race_count": 10,
+            "changed_race_rate": 0.0448,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.0179,
+            "inner_race_count": 6,
+            "inner_race_rate": 0.0269
         },
         "4861": {
             "number": 4861,
@@ -11023,17 +11023,6 @@
             "inner_race_count": 9,
             "inner_race_rate": 0.0321
         },
-        "3680": {
-            "number": 3680,
-            "name": "森林 太",
-            "race_count": 224,
-            "changed_race_count": 6,
-            "changed_race_rate": 0.0268,
-            "outer_race_count": 4,
-            "outer_race_rate": 0.0179,
-            "inner_race_count": 2,
-            "inner_race_rate": 0.0089
-        },
         "4726": {
             "number": 4726,
             "name": "島田 なぎさ",
@@ -11055,6 +11044,17 @@
             "outer_race_rate": 0.0179,
             "inner_race_count": 2,
             "inner_race_rate": 0.0119
+        },
+        "3680": {
+            "number": 3680,
+            "name": "森林 太",
+            "race_count": 225,
+            "changed_race_count": 6,
+            "changed_race_rate": 0.0267,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.0178,
+            "inner_race_count": 2,
+            "inner_race_rate": 0.0089
         },
         "5207": {
             "number": 5207,
@@ -11147,13 +11147,13 @@
         "4685": {
             "number": 4685,
             "name": "島村 隆幸",
-            "race_count": 228,
+            "race_count": 229,
             "changed_race_count": 12,
-            "changed_race_rate": 0.0526,
+            "changed_race_rate": 0.0524,
             "outer_race_count": 4,
             "outer_race_rate": 0.0175,
             "inner_race_count": 8,
-            "inner_race_rate": 0.0351
+            "inner_race_rate": 0.0349
         },
         "5431": {
             "number": 5431,
@@ -11334,13 +11334,13 @@
         "3612": {
             "number": 3612,
             "name": "馬袋 義則",
-            "race_count": 290,
+            "race_count": 291,
             "changed_race_count": 16,
-            "changed_race_rate": 0.0552,
+            "changed_race_rate": 0.055,
             "outer_race_count": 5,
             "outer_race_rate": 0.0172,
             "inner_race_count": 11,
-            "inner_race_rate": 0.0379
+            "inner_race_rate": 0.0378
         },
         "4022": {
             "number": 4022,
@@ -11356,9 +11356,9 @@
         "3978": {
             "number": 3978,
             "name": "齊藤 仁",
-            "race_count": 232,
+            "race_count": 233,
             "changed_race_count": 5,
-            "changed_race_rate": 0.0216,
+            "changed_race_rate": 0.0215,
             "outer_race_count": 4,
             "outer_race_rate": 0.0172,
             "inner_race_count": 1,
@@ -11452,17 +11452,6 @@
             "inner_race_count": 1,
             "inner_race_rate": 0.0057
         },
-        "4502": {
-            "number": 4502,
-            "name": "遠藤 エミ",
-            "race_count": 235,
-            "changed_race_count": 5,
-            "changed_race_rate": 0.0213,
-            "outer_race_count": 4,
-            "outer_race_rate": 0.017,
-            "inner_race_count": 1,
-            "inner_race_rate": 0.0043
-        },
         "3370": {
             "number": 3370,
             "name": "坪内 実",
@@ -11495,6 +11484,17 @@
             "outer_race_rate": 0.0169,
             "inner_race_count": 4,
             "inner_race_rate": 0.0225
+        },
+        "4502": {
+            "number": 4502,
+            "name": "遠藤 エミ",
+            "race_count": 236,
+            "changed_race_count": 5,
+            "changed_race_rate": 0.0212,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.0169,
+            "inner_race_count": 1,
+            "inner_race_rate": 0.0042
         },
         "4637": {
             "number": 4637,
@@ -11631,13 +11631,13 @@
         "3779": {
             "number": 3779,
             "name": "原田 幸哉",
-            "race_count": 239,
+            "race_count": 240,
             "changed_race_count": 15,
-            "changed_race_rate": 0.0628,
+            "changed_race_rate": 0.0625,
             "outer_race_count": 4,
             "outer_race_rate": 0.0167,
             "inner_race_count": 11,
-            "inner_race_rate": 0.046
+            "inner_race_rate": 0.0458
         },
         "5471": {
             "number": 5471,
@@ -11862,13 +11862,13 @@
         "4477": {
             "number": 4477,
             "name": "篠崎 仁志",
-            "race_count": 245,
+            "race_count": 246,
             "changed_race_count": 9,
-            "changed_race_rate": 0.0367,
+            "changed_race_rate": 0.0366,
             "outer_race_count": 4,
             "outer_race_rate": 0.0163,
             "inner_race_count": 5,
-            "inner_race_rate": 0.0204
+            "inner_race_rate": 0.0203
         },
         "5075": {
             "number": 5075,
@@ -12035,17 +12035,6 @@
             "inner_race_count": 5,
             "inner_race_rate": 0.0266
         },
-        "4290": {
-            "number": 4290,
-            "name": "稲田 浩二",
-            "race_count": 250,
-            "changed_race_count": 5,
-            "changed_race_rate": 0.02,
-            "outer_race_count": 4,
-            "outer_race_rate": 0.016,
-            "inner_race_count": 1,
-            "inner_race_rate": 0.004
-        },
         "5074": {
             "number": 5074,
             "name": "大澤 誠也",
@@ -12060,13 +12049,13 @@
         "4188": {
             "number": 4188,
             "name": "久田 敏之",
-            "race_count": 251,
+            "race_count": 252,
             "changed_race_count": 12,
-            "changed_race_rate": 0.0478,
+            "changed_race_rate": 0.0476,
             "outer_race_count": 4,
             "outer_race_rate": 0.0159,
             "inner_race_count": 8,
-            "inner_race_rate": 0.0319
+            "inner_race_rate": 0.0317
         },
         "5390": {
             "number": 5390,
@@ -12089,6 +12078,17 @@
             "outer_race_rate": 0.0159,
             "inner_race_count": 3,
             "inner_race_rate": 0.0119
+        },
+        "4290": {
+            "number": 4290,
+            "name": "稲田 浩二",
+            "race_count": 251,
+            "changed_race_count": 5,
+            "changed_race_rate": 0.0199,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.0159,
+            "inner_race_count": 1,
+            "inner_race_rate": 0.004
         },
         "5177": {
             "number": 5177,
@@ -12420,17 +12420,6 @@
             "inner_race_count": 3,
             "inner_race_rate": 0.0152
         },
-        "3567": {
-            "number": 3567,
-            "name": "吉岡 誠",
-            "race_count": 132,
-            "changed_race_count": 3,
-            "changed_race_rate": 0.0227,
-            "outer_race_count": 2,
-            "outer_race_rate": 0.0152,
-            "inner_race_count": 1,
-            "inner_race_rate": 0.0076
-        },
         "4998": {
             "number": 4998,
             "name": "中村 かなえ",
@@ -12519,6 +12508,17 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.0101
         },
+        "4337": {
+            "number": 4337,
+            "name": "平本 真之",
+            "race_count": 267,
+            "changed_race_count": 16,
+            "changed_race_rate": 0.0599,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.015,
+            "inner_race_count": 12,
+            "inner_race_rate": 0.0449
+        },
         "3334": {
             "number": 3334,
             "name": "角 ひとみ",
@@ -12529,6 +12529,17 @@
             "outer_race_rate": 0.015,
             "inner_race_count": 11,
             "inner_race_rate": 0.0414
+        },
+        "3567": {
+            "number": 3567,
+            "name": "吉岡 誠",
+            "race_count": 133,
+            "changed_race_count": 3,
+            "changed_race_rate": 0.0226,
+            "outer_race_count": 2,
+            "outer_race_rate": 0.015,
+            "inner_race_count": 1,
+            "inner_race_rate": 0.0075
         },
         "4535": {
             "number": 4535,
@@ -12706,17 +12717,6 @@
             "inner_race_count": 13,
             "inner_race_rate": 0.0478
         },
-        "4118": {
-            "number": 4118,
-            "name": "宇佐見 淳",
-            "race_count": 273,
-            "changed_race_count": 6,
-            "changed_race_rate": 0.022,
-            "outer_race_count": 4,
-            "outer_race_rate": 0.0147,
-            "inner_race_count": 2,
-            "inner_race_rate": 0.0073
-        },
         "4509": {
             "number": 4509,
             "name": "平見 真彦",
@@ -12760,6 +12760,17 @@
             "outer_race_rate": 0.0146,
             "inner_race_count": 5,
             "inner_race_rate": 0.0244
+        },
+        "4118": {
+            "number": 4118,
+            "name": "宇佐見 淳",
+            "race_count": 274,
+            "changed_race_count": 6,
+            "changed_race_rate": 0.0219,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.0146,
+            "inner_race_count": 2,
+            "inner_race_rate": 0.0073
         },
         "4133": {
             "number": 4133,
@@ -12860,17 +12871,6 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.0096
         },
-        "4058": {
-            "number": 4058,
-            "name": "野末 智一",
-            "race_count": 279,
-            "changed_race_count": 20,
-            "changed_race_rate": 0.0717,
-            "outer_race_count": 4,
-            "outer_race_rate": 0.0143,
-            "inner_race_count": 16,
-            "inner_race_rate": 0.0573
-        },
         "5338": {
             "number": 5338,
             "name": "香月 大輝",
@@ -12903,6 +12903,17 @@
             "outer_race_rate": 0.0142,
             "inner_race_count": 7,
             "inner_race_rate": 0.0332
+        },
+        "4058": {
+            "number": 4058,
+            "name": "野末 智一",
+            "race_count": 281,
+            "changed_race_count": 20,
+            "changed_race_rate": 0.0712,
+            "outer_race_count": 4,
+            "outer_race_rate": 0.0142,
+            "inner_race_count": 16,
+            "inner_race_rate": 0.0569
         },
         "4900": {
             "number": 4900,
@@ -13047,17 +13058,6 @@
             "inner_race_count": 5,
             "inner_race_rate": 0.0234
         },
-        "4466": {
-            "number": 4466,
-            "name": "南 佑典",
-            "race_count": 215,
-            "changed_race_count": 12,
-            "changed_race_rate": 0.0558,
-            "outer_race_count": 3,
-            "outer_race_rate": 0.014,
-            "inner_race_count": 9,
-            "inner_race_rate": 0.0419
-        },
         "4933": {
             "number": 4933,
             "name": "板橋 侑我",
@@ -13101,6 +13101,17 @@
             "outer_race_rate": 0.014,
             "inner_race_count": 2,
             "inner_race_rate": 0.014
+        },
+        "4466": {
+            "number": 4466,
+            "name": "南 佑典",
+            "race_count": 216,
+            "changed_race_count": 12,
+            "changed_race_rate": 0.0556,
+            "outer_race_count": 3,
+            "outer_race_rate": 0.0139,
+            "inner_race_count": 9,
+            "inner_race_rate": 0.0417
         },
         "4570": {
             "number": 4570,
@@ -13292,13 +13303,13 @@
         "4371": {
             "number": 4371,
             "name": "西山 貴浩",
-            "race_count": 225,
+            "race_count": 226,
             "changed_race_count": 9,
-            "changed_race_rate": 0.04,
+            "changed_race_rate": 0.0398,
             "outer_race_count": 3,
             "outer_race_rate": 0.0133,
             "inner_race_count": 6,
-            "inner_race_rate": 0.0267
+            "inner_race_rate": 0.0265
         },
         "4117": {
             "number": 4117,
@@ -13941,17 +13952,6 @@
         "3911": {
             "number": 3911,
             "name": "鈴木 猛",
-            "race_count": 245,
-            "changed_race_count": 6,
-            "changed_race_rate": 0.0245,
-            "outer_race_count": 3,
-            "outer_race_rate": 0.0122,
-            "inner_race_count": 3,
-            "inner_race_rate": 0.0122
-        },
-        "4427": {
-            "number": 4427,
-            "name": "秦 英悟",
             "race_count": 246,
             "changed_race_count": 6,
             "changed_race_rate": 0.0244,
@@ -13981,6 +13981,17 @@
             "outer_race_rate": 0.0121,
             "inner_race_count": 4,
             "inner_race_rate": 0.0242
+        },
+        "4427": {
+            "number": 4427,
+            "name": "秦 英悟",
+            "race_count": 247,
+            "changed_race_count": 6,
+            "changed_race_rate": 0.0243,
+            "outer_race_count": 3,
+            "outer_race_rate": 0.0121,
+            "inner_race_count": 3,
+            "inner_race_rate": 0.0121
         },
         "4546": {
             "number": 4546,
@@ -14073,24 +14084,13 @@
         "4030": {
             "number": 4030,
             "name": "森高 一真",
-            "race_count": 252,
+            "race_count": 253,
             "changed_race_count": 4,
-            "changed_race_rate": 0.0159,
+            "changed_race_rate": 0.0158,
             "outer_race_count": 3,
             "outer_race_rate": 0.0119,
             "inner_race_count": 1,
             "inner_race_rate": 0.004
-        },
-        "4907": {
-            "number": 4907,
-            "name": "小池 修平",
-            "race_count": 252,
-            "changed_race_count": 16,
-            "changed_race_rate": 0.0635,
-            "outer_race_count": 3,
-            "outer_race_rate": 0.0119,
-            "inner_race_count": 13,
-            "inner_race_rate": 0.0516
         },
         "5356": {
             "number": 5356,
@@ -14113,6 +14113,17 @@
             "outer_race_rate": 0.0118,
             "inner_race_count": 4,
             "inner_race_rate": 0.0157
+        },
+        "4907": {
+            "number": 4907,
+            "name": "小池 修平",
+            "race_count": 254,
+            "changed_race_count": 16,
+            "changed_race_rate": 0.063,
+            "outer_race_count": 3,
+            "outer_race_rate": 0.0118,
+            "inner_race_count": 13,
+            "inner_race_rate": 0.0512
         },
         "4472": {
             "number": 4472,
@@ -14213,17 +14224,6 @@
             "inner_race_count": 14,
             "inner_race_rate": 0.0545
         },
-        "3551": {
-            "number": 3551,
-            "name": "藤田 美代",
-            "race_count": 171,
-            "changed_race_count": 5,
-            "changed_race_rate": 0.0292,
-            "outer_race_count": 2,
-            "outer_race_rate": 0.0117,
-            "inner_race_count": 3,
-            "inner_race_rate": 0.0175
-        },
         "3489": {
             "number": 3489,
             "name": "大場 敏",
@@ -14256,6 +14256,17 @@
             "outer_race_rate": 0.0116,
             "inner_race_count": 5,
             "inner_race_rate": 0.0193
+        },
+        "3551": {
+            "number": 3551,
+            "name": "藤田 美代",
+            "race_count": 172,
+            "changed_race_count": 5,
+            "changed_race_rate": 0.0291,
+            "outer_race_count": 2,
+            "outer_race_rate": 0.0116,
+            "inner_race_count": 3,
+            "inner_race_rate": 0.0174
         },
         "4569": {
             "number": 4569,
@@ -14345,17 +14356,6 @@
             "inner_race_count": 5,
             "inner_race_rate": 0.0287
         },
-        "5043": {
-            "number": 5043,
-            "name": "中村 日向",
-            "race_count": 264,
-            "changed_race_count": 6,
-            "changed_race_rate": 0.0227,
-            "outer_race_count": 3,
-            "outer_race_rate": 0.0114,
-            "inner_race_count": 3,
-            "inner_race_rate": 0.0114
-        },
         "4720": {
             "number": 4720,
             "name": "西澤 日花里",
@@ -14389,16 +14389,16 @@
             "inner_race_count": 5,
             "inner_race_rate": 0.0286
         },
-        "4337": {
-            "number": 4337,
-            "name": "平本 真之",
-            "race_count": 266,
-            "changed_race_count": 15,
-            "changed_race_rate": 0.0564,
+        "5043": {
+            "number": 5043,
+            "name": "中村 日向",
+            "race_count": 265,
+            "changed_race_count": 6,
+            "changed_race_rate": 0.0226,
             "outer_race_count": 3,
             "outer_race_rate": 0.0113,
-            "inner_race_count": 12,
-            "inner_race_rate": 0.0451
+            "inner_race_count": 3,
+            "inner_race_rate": 0.0113
         },
         "5136": {
             "number": 5136,
@@ -14455,17 +14455,6 @@
             "inner_race_count": 7,
             "inner_race_rate": 0.0391
         },
-        "4063": {
-            "number": 4063,
-            "name": "市橋 卓士",
-            "race_count": 268,
-            "changed_race_count": 35,
-            "changed_race_rate": 0.1306,
-            "outer_race_count": 3,
-            "outer_race_rate": 0.0112,
-            "inner_race_count": 32,
-            "inner_race_rate": 0.1194
-        },
         "4635": {
             "number": 4635,
             "name": "峰重 力也",
@@ -14488,16 +14477,16 @@
             "inner_race_count": 2,
             "inner_race_rate": 0.0225
         },
-        "3904": {
-            "number": 3904,
-            "name": "森 貴洋",
-            "race_count": 179,
-            "changed_race_count": 10,
-            "changed_race_rate": 0.0559,
-            "outer_race_count": 2,
-            "outer_race_rate": 0.0112,
-            "inner_race_count": 8,
-            "inner_race_rate": 0.0447
+        "4063": {
+            "number": 4063,
+            "name": "市橋 卓士",
+            "race_count": 270,
+            "changed_race_count": 35,
+            "changed_race_rate": 0.1296,
+            "outer_race_count": 3,
+            "outer_race_rate": 0.0111,
+            "inner_race_count": 32,
+            "inner_race_rate": 0.1185
         },
         "4728": {
             "number": 4728,
@@ -14542,6 +14531,17 @@
             "outer_race_rate": 0.0111,
             "inner_race_count": 3,
             "inner_race_rate": 0.0111
+        },
+        "3904": {
+            "number": 3904,
+            "name": "森 貴洋",
+            "race_count": 180,
+            "changed_race_count": 10,
+            "changed_race_rate": 0.0556,
+            "outer_race_count": 2,
+            "outer_race_rate": 0.0111,
+            "inner_race_count": 8,
+            "inner_race_rate": 0.0444
         },
         "5462": {
             "number": 5462,
@@ -15151,9 +15151,9 @@
         "4821": {
             "number": 4821,
             "name": "妻鳥 晋也",
-            "race_count": 206,
+            "race_count": 207,
             "changed_race_count": 4,
-            "changed_race_rate": 0.0194,
+            "changed_race_rate": 0.0193,
             "outer_race_count": 2,
             "outer_race_rate": 0.0097,
             "inner_race_count": 2,
@@ -15184,13 +15184,13 @@
         "5050": {
             "number": 5050,
             "name": "木下 雄介",
-            "race_count": 206,
+            "race_count": 207,
             "changed_race_count": 6,
-            "changed_race_rate": 0.0291,
+            "changed_race_rate": 0.029,
             "outer_race_count": 2,
             "outer_race_rate": 0.0097,
             "inner_race_count": 4,
-            "inner_race_rate": 0.0194
+            "inner_race_rate": 0.0193
         },
         "5453": {
             "number": 5453,
@@ -15415,13 +15415,13 @@
         "4006": {
             "number": 4006,
             "name": "小野 勇作",
-            "race_count": 217,
+            "race_count": 218,
             "changed_race_count": 6,
-            "changed_race_rate": 0.0276,
+            "changed_race_rate": 0.0275,
             "outer_race_count": 2,
             "outer_race_rate": 0.0092,
             "inner_race_count": 4,
-            "inner_race_rate": 0.0184
+            "inner_race_rate": 0.0183
         },
         "3340": {
             "number": 3340,
@@ -15544,17 +15544,6 @@
             "inner_race_count": 11,
             "inner_race_rate": 0.0491
         },
-        "4365": {
-            "number": 4365,
-            "name": "盛本 真輔",
-            "race_count": 225,
-            "changed_race_count": 22,
-            "changed_race_rate": 0.0978,
-            "outer_race_count": 2,
-            "outer_race_rate": 0.0089,
-            "inner_race_count": 20,
-            "inner_race_rate": 0.0889
-        },
         "3737": {
             "number": 3737,
             "name": "上平 真二",
@@ -15613,13 +15602,24 @@
         "3692": {
             "number": 3692,
             "name": "竹腰 正樹",
-            "race_count": 227,
+            "race_count": 228,
             "changed_race_count": 8,
-            "changed_race_rate": 0.0352,
+            "changed_race_rate": 0.0351,
             "outer_race_count": 2,
             "outer_race_rate": 0.0088,
             "inner_race_count": 6,
-            "inner_race_rate": 0.0264
+            "inner_race_rate": 0.0263
+        },
+        "4365": {
+            "number": 4365,
+            "name": "盛本 真輔",
+            "race_count": 227,
+            "changed_race_count": 22,
+            "changed_race_rate": 0.0969,
+            "outer_race_count": 2,
+            "outer_race_rate": 0.0088,
+            "inner_race_count": 20,
+            "inner_race_rate": 0.0881
         },
         "3556": {
             "number": 3556,
@@ -15698,17 +15698,6 @@
             "inner_race_count": 0,
             "inner_race_rate": 0
         },
-        "4522": {
-            "number": 4522,
-            "name": "古澤 光紀",
-            "race_count": 233,
-            "changed_race_count": 8,
-            "changed_race_rate": 0.0343,
-            "outer_race_count": 2,
-            "outer_race_rate": 0.0086,
-            "inner_race_count": 6,
-            "inner_race_rate": 0.0258
-        },
         "4825": {
             "number": 4825,
             "name": "倉持 莉々",
@@ -15719,17 +15708,6 @@
             "outer_race_rate": 0.0086,
             "inner_race_count": 9,
             "inner_race_rate": 0.0388
-        },
-        "3548": {
-            "number": 3548,
-            "name": "室田 泰史",
-            "race_count": 235,
-            "changed_race_count": 4,
-            "changed_race_rate": 0.017,
-            "outer_race_count": 2,
-            "outer_race_rate": 0.0085,
-            "inner_race_count": 2,
-            "inner_race_rate": 0.0085
         },
         "3623": {
             "number": 3623,
@@ -15752,6 +15730,28 @@
             "outer_race_rate": 0.0085,
             "inner_race_count": 4,
             "inner_race_rate": 0.0171
+        },
+        "4522": {
+            "number": 4522,
+            "name": "古澤 光紀",
+            "race_count": 234,
+            "changed_race_count": 8,
+            "changed_race_rate": 0.0342,
+            "outer_race_count": 2,
+            "outer_race_rate": 0.0085,
+            "inner_race_count": 6,
+            "inner_race_rate": 0.0256
+        },
+        "3548": {
+            "number": 3548,
+            "name": "室田 泰史",
+            "race_count": 237,
+            "changed_race_count": 4,
+            "changed_race_rate": 0.0169,
+            "outer_race_count": 2,
+            "outer_race_rate": 0.0084,
+            "inner_race_count": 2,
+            "inner_race_rate": 0.0084
         },
         "5137": {
             "number": 5137,
@@ -16108,13 +16108,13 @@
         "4262": {
             "number": 4262,
             "name": "馬場 貴也",
-            "race_count": 278,
+            "race_count": 279,
             "changed_race_count": 8,
-            "changed_race_rate": 0.0288,
+            "changed_race_rate": 0.0287,
             "outer_race_count": 2,
             "outer_race_rate": 0.0072,
             "inner_race_count": 6,
-            "inner_race_rate": 0.0216
+            "inner_race_rate": 0.0215
         },
         "4743": {
             "number": 4743,
@@ -16416,9 +16416,9 @@
         "3878": {
             "number": 3878,
             "name": "胡本 悟志",
-            "race_count": 174,
+            "race_count": 175,
             "changed_race_count": 2,
-            "changed_race_rate": 0.0115,
+            "changed_race_rate": 0.0114,
             "outer_race_count": 1,
             "outer_race_rate": 0.0057,
             "inner_race_count": 1,
@@ -16603,13 +16603,13 @@
         "3876": {
             "number": 3876,
             "name": "中辻 崇人",
-            "race_count": 197,
+            "race_count": 198,
             "changed_race_count": 17,
-            "changed_race_rate": 0.0863,
+            "changed_race_rate": 0.0859,
             "outer_race_count": 1,
             "outer_race_rate": 0.0051,
             "inner_race_count": 16,
-            "inner_race_rate": 0.0812
+            "inner_race_rate": 0.0808
         },
         "3761": {
             "number": 3761,
@@ -16680,13 +16680,13 @@
         "3708": {
             "number": 3708,
             "name": "岡部 貴司",
-            "race_count": 204,
+            "race_count": 205,
             "changed_race_count": 8,
-            "changed_race_rate": 0.0392,
+            "changed_race_rate": 0.039,
             "outer_race_count": 1,
             "outer_race_rate": 0.0049,
             "inner_race_count": 7,
-            "inner_race_rate": 0.0343
+            "inner_race_rate": 0.0341
         },
         "4313": {
             "number": 4313,
@@ -16856,13 +16856,13 @@
         "4939": {
             "number": 4939,
             "name": "宮之原 輝紀",
-            "race_count": 222,
-            "changed_race_count": 9,
-            "changed_race_rate": 0.0405,
+            "race_count": 223,
+            "changed_race_count": 10,
+            "changed_race_rate": 0.0448,
             "outer_race_count": 1,
             "outer_race_rate": 0.0045,
-            "inner_race_count": 8,
-            "inner_race_rate": 0.036
+            "inner_race_count": 9,
+            "inner_race_rate": 0.0404
         },
         "3841": {
             "number": 3841,
@@ -16955,9 +16955,9 @@
         "4428": {
             "number": 4428,
             "name": "有賀 達也",
-            "race_count": 233,
+            "race_count": 234,
             "changed_race_count": 2,
-            "changed_race_rate": 0.0086,
+            "changed_race_rate": 0.0085,
             "outer_race_count": 1,
             "outer_race_rate": 0.0043,
             "inner_race_count": 1,
@@ -17142,13 +17142,13 @@
         "4066": {
             "number": 4066,
             "name": "東本 勝利",
-            "race_count": 251,
+            "race_count": 253,
             "changed_race_count": 3,
-            "changed_race_rate": 0.012,
+            "changed_race_rate": 0.0119,
             "outer_race_count": 1,
             "outer_race_rate": 0.004,
             "inner_race_count": 2,
-            "inner_race_rate": 0.008
+            "inner_race_rate": 0.0079
         },
         "4373": {
             "number": 4373,
@@ -17186,13 +17186,13 @@
         "4166": {
             "number": 4166,
             "name": "吉田 拡郎",
-            "race_count": 264,
+            "race_count": 265,
             "changed_race_count": 4,
-            "changed_race_rate": 0.0152,
+            "changed_race_rate": 0.0151,
             "outer_race_count": 1,
             "outer_race_rate": 0.0038,
             "inner_race_count": 3,
-            "inner_race_rate": 0.0114
+            "inner_race_rate": 0.0113
         },
         "4452": {
             "number": 4452,
@@ -17296,24 +17296,24 @@
         "4013": {
             "number": 4013,
             "name": "中島 孝平",
-            "race_count": 240,
+            "race_count": 241,
             "changed_race_count": 4,
-            "changed_race_rate": 0.0167,
+            "changed_race_rate": 0.0166,
             "outer_race_count": 0,
             "outer_race_rate": 0,
             "inner_race_count": 4,
-            "inner_race_rate": 0.0167
+            "inner_race_rate": 0.0166
         },
         "4061": {
             "number": 4061,
             "name": "萩原 秀人",
-            "race_count": 289,
+            "race_count": 290,
             "changed_race_count": 5,
-            "changed_race_rate": 0.0173,
+            "changed_race_rate": 0.0172,
             "outer_race_count": 0,
             "outer_race_rate": 0,
             "inner_race_count": 5,
-            "inner_race_rate": 0.0173
+            "inner_race_rate": 0.0172
         },
         "4065": {
             "number": 4065,
@@ -17549,13 +17549,13 @@
         "3590": {
             "number": 3590,
             "name": "濱野谷 憲吾",
-            "race_count": 253,
+            "race_count": 254,
             "changed_race_count": 5,
-            "changed_race_rate": 0.0198,
+            "changed_race_rate": 0.0197,
             "outer_race_count": 0,
             "outer_race_rate": 0,
             "inner_race_count": 5,
-            "inner_race_rate": 0.0198
+            "inner_race_rate": 0.0197
         },
         "4098": {
             "number": 4098,
@@ -17802,7 +17802,7 @@
         "5465": {
             "number": 5465,
             "name": "直江 健成",
-            "race_count": 86,
+            "race_count": 87,
             "changed_race_count": 0,
             "changed_race_rate": 0,
             "outer_race_count": 0,
@@ -17813,7 +17813,7 @@
         "5450": {
             "number": 5450,
             "name": "藤本 遼磨",
-            "race_count": 83,
+            "race_count": 84,
             "changed_race_count": 0,
             "changed_race_rate": 0,
             "outer_race_count": 0,
